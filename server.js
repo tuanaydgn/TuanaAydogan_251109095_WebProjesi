@@ -389,7 +389,7 @@ app.post("/rezervasyonEkle", (req, res) => {
 });
 
 /* Rezervasyon silme sistemi */
-app.get("/rezervasyonSil/:id", (req, res) => {
+app.get("/api/251109095/sil/:id", (req, res) => {
 
     const id = req.params.id;
 
@@ -424,7 +424,7 @@ app.get("/rezervasyonSil/:id", (req, res) => {
 });
 
 /* Düzenleme sayfası */
-app.get("/duzenle/:id", (req, res) => {
+app.get("/api/251109095/duzenle/:id", (req, res) => {
 
     const id = req.params.id;
 
