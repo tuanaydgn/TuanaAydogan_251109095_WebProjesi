@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Admin Paneli</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+
+</head>
+
+<body>
+
+    <!-- Kapak alanı -->
+<div class="t-kapak-alan">
+
+    <img src="/images/kapak.jpg"
+    alt="Kapak"
+    class="t-kapak-resim">
+
+    <div class="t-kapak-icerik">
+
+        <h1 class="t-kapak-yazi">
+            Admin Paneli
+        </h1>
+
+        <p class="t-kapak-alt-yazi">
+            Rezervasyon yönetim sistemi
+        </p>
+
+    </div>
+
+</div>
+
+<nav class="t-menu">
+
+    <ul class="t-menu-liste">
+
+        <li>
+            <a href="/">Anasayfa</a>
+        </li>
+
+        <li>
+            <a href="/hakkimizda">Hakkımızda</a>
+        </li>
+
+        <li>
+            <a href="/iletisim">İletişim</a>
+        </li>
+
+        <li>
+            <a href="/admin">Admin Paneli</a>
+        </li>
+
+    </ul>
+
+</nav>
+
+<section class="t-hosgeldin-alan">
+
+    <% if(durum === "basarili"){ %>
+
+    <div class="t-basarili-mesaj">
+
+       Giriş başarılı ✅
+
+    </div>
+
+    <% } %>
+
+    <h2>
+        Hoşgeldin <%= kullaniciAdi %> 👋
+    </h2>
+
+    <p>
+        Kamp rezervasyon yönetim paneline giriş yaptınız.
+    </p>
+
+</section>
+
+<section class="t-istatistik-alan">
+
+    <div class="t-istatistik-kart">
+
+        <div class="t-istatistik-icon">
+            👤
+        </div>
+
+        <h3>
+            Toplam Kullanıcı
+        </h3>
+
+        <p>
+            <%= toplamKullanici %>
+        </p>
+
+    </div>
+
+
+
+    <div class="t-istatistik-kart">
+
+        <div class="t-istatistik-icon">
+            🏕️
+        </div>
+
+        <h3>
+            Toplam Rezervasyon
+        </h3>
+
+        <p>
+            <%= toplamRezervasyon %>
+        </p>
+
+    </div>
+
+
+
+    <div class="t-istatistik-kart">
+
+        <div class="t-istatistik-icon">
+            ⭐
+        </div>
+
+        <h3>
+            VIP Paket
+        </h3>
+
+        <p>
+            <%= vipSayisi %>
+        </p>
+
+    </div>
+
+</section>
+
+<div class="t-cikis-alan">
+
+    <a href="/cikis" class="t-cikis-buton">
+        Çıkış Yap
+    </a>
+
+</div>
+
+<!-- Hocam burada adminin yeni rezervasyon ekleyebilmesi için form oluşturdum -->
+<section class="t-admin-alan">
+
+    <div class="t-admin-form">
+
+        <h2>
+            Yeni Rezervasyon Ekle
+        </h2>
+
+        <form action="/api/251109095/rezervasyonEkle" method="POST">
+
+            <div class="t-admin-satir">
+
+                <label>Müşteri Adı</label>
+
+                <input type="text"
+                name="musteri_adi"
+                placeholder="Müşteri adı">
+
+            </div>
+
+            <div class="t-admin-satir">
+
+                <label>Kamp Alanı</label>
+
+                <select name="kamp_alani">
+
+                    <option>Sapanca Göl Kampı</option>
+
+                    <option>Derin Irmak Bungalov</option>
+
+                    <option>Onyx Camping Sapanca</option>
+
+                    <option>Gölbaşı Aile Piknik ve Kamp Alanı</option>
+
+                </select>
+
+            </div>
+
+            <div class="t-admin-satir">
+
+                <label>Tarih</label>
+
+                <input type="date"
+                name="tarih">
+
+            </div>
+
+            <div class="t-admin-satir">
+
+                <label>Paket Türü</label>
+
+                <select name="paket">
+
+                    <option>Standart Çadır</option>
+
+                    <option>Bungalov</option>
+
+                    <option>VIP Tur</option>
+
+                </select>
+
+            </div>
+
+            <div class="t-admin-buton">
+
+                <button type="submit">
+                    Rezervasyon Ekle
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</section>
+
+<section class="t-rezervasyon-liste">
+
+    <h2>
+        Rezervasyon Listesi
+    </h2>
+
+    <table class="t-rezervasyon-tablo">
+
+        <thead>
+
+            <tr>
+
+                <th>ID</th>
+
+                <th>Müşteri</th>
+
+                <th>Kamp Alanı</th>
+
+                <th>Tarih</th>
+
+                <th>Paket</th>
+
+                <th>Fiyat</th>
+
+                <th>İşlem</th>
+
+                <th>Düzenle</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody>
+
+            <% rezervasyonlar.forEach((rezervasyon) => { %>
+
+            <tr>
+
+                <td><%= rezervasyon.id %></td>
+
+                <td><%= rezervasyon.musteri_adi %></td>
+
+                <td><%= rezervasyon.kamp_alani %></td>
+
+                <td><%= new Date(rezervasyon.tarih).toLocaleDateString('tr-TR') %></td>
+
+                <td><%= rezervasyon.paket %></td>
+
+                <td><%= rezervasyon.fiyat %></td>
+
+                <td>
+
+                    <a href="/api/251109095/sil/<%= rezervasyon.id %>" class="t-sil-buton">
+
+                        Sil
+
+                    </a>
+
+                </td>
+
+                <td>
+
+                    <a href="/api/251109095/duzenle/<%= rezervasyon.id %>"
+                    class="t-duzenle-buton">
+
+                        Düzenle
+
+                    </a>
+
+                </td>
+
+            </tr>
+
+            <% }) %>
+
+        </tbody>
+
+    </table>
+
+</section>
+
+
+<footer class="t-kapanis">
+
+    <h2>Doğa’da Bir Mola</h2>
+
+    <p>
+        Yönetim paneli üzerinden rezervasyon işlemleri yapılabilir.
+    </p>
+
+    <div class="t-kapanis-alt">
+        © 2026 Tüm Hakları Saklıdır
+    </div>
+
+</footer>
+
+</body>
+</html>

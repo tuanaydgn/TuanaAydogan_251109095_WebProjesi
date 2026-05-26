@@ -1,0 +1,958 @@
+/* İNDEX KISMI / ANASAYFA */
+
+/* Hocam burada tüm sayfada ortak görünüm olması için body ayarı yaptım */
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+/* Hocam burada kapak görselinin taşmaması için relative kullandım */
+.t-kapak-alan{
+    position: relative;
+    width: 100%;
+    height: 500px;
+    overflow: hidden;
+}
+
+/* Görselin alanı tam kaplaması için object-fit kullandım */
+.t-kapak-resim{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Yazıları görselin üstüne bindirmek için absolute kullandım */
+.t-kapak-icerik{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    text-align: center;
+    color: white;
+
+    /* Hocam burada yazının görselin üstünde kalması için z-index kullandım */
+    z-index: 5;
+}
+
+.t-kapak-logo{
+    width: 100px;
+    margin-bottom: 10px;
+}
+
+.t-kapak-yazi{
+    font-size: 55px;
+    margin: 0;
+}
+
+.t-kapak-alt-yazi{
+    font-size: 20px;
+}
+
+/* Menü alanı */
+.t-menu{
+    background-color: #3b1b0c;
+}
+
+/* Hocam burada menü elemanlarını yan yana getirmek için flex kullandım */
+.t-menu-liste{
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.t-menu-liste li a{
+    display: block;
+    padding: 18px 30px;
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+/* Üzerine gelince dikkat çekmesi için hover kullandım */
+.t-menu-liste li a:hover{
+    background-color: #228B22;
+    transition: 0.4s;
+}
+
+/* Kamp alanları bölümü */
+.t-kamp-alan{
+    padding: 50px;
+}
+
+/* Başlığı ortalamak için text-align kullandım */
+.t-kamp-baslik{
+    text-align: center;
+    color: #228B22;
+    margin-bottom: 35px;
+}
+
+/* Kartları yan yana dizmek için flex kullandım */
+.t-kamp-kartlar{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+/* Kart tasarımı */
+.t-kamp-kart{
+    width: 30%;
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+
+    transition: 0.4s;
+}
+
+/* Hover efekti */
+.t-kamp-kart:hover{
+    transform: translateY(-8px);
+}
+
+/* Fotoğraf ayarları */
+.t-kamp-kart img{
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.t-kamp-kart h3{
+    color: #228B22;
+    margin-top: 15px;
+}
+
+.t-kamp-kart p{
+    padding: 0 15px;
+    line-height: 1.6;
+}
+
+/* Rezervasyon butonu */
+.t-rezervasyon-buton{
+    margin: 20px 0;
+    padding: 10px 25px;
+    background-color: #228B22;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Hover olunca buton koyulaşsın */
+.t-rezervasyon-buton:hover{
+    background-color: #1c721c;
+}
+
+/* Fiyat listesi alanı */
+.t-fiyat-alan{
+    padding: 60px;
+    background-color: #f7faf7;
+}
+
+/* Başlık */
+.t-fiyat-baslik{
+    text-align: center;
+    color: #228B22;
+    margin-bottom: 35px;
+    font-size: 32px;
+}
+
+/* Tablo genel görünüm */
+.t-fiyat-tablo{
+    width: 100%;
+    border-collapse: collapse;
+    overflow: hidden;
+    border-radius: 12px;
+
+    background-color: white;
+
+    box-shadow: 0 0 15px rgba(0,0,0,0.08);
+}
+
+/* Başlık satırı */
+.t-fiyat-tablo th{
+    background-color: #228B22;
+    color: white;
+    padding: 18px;
+    font-size: 17px;
+}
+
+/* Hücreler */
+.t-fiyat-tablo td{
+    padding: 16px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Hocam burada satırların daha okunaklı olması için nth-child kullandım */
+.t-fiyat-tablo tr:nth-child(even){
+    background-color: #edf7ed;
+}
+
+.t-fiyat-tablo tr:nth-child(odd){
+    background-color: white;
+}
+
+/* Hover efekti */
+.t-fiyat-tablo tr:hover{
+    background-color: #dff0df;
+    transition: 0.3s;
+}
+
+/* Video alanı */
+.t-video-alan{
+    padding: 60px 20px;
+    text-align: center;
+    background-color: #f1f8f4;
+}
+
+.t-video-alan h2{
+    color: #228B22;
+    margin-bottom: 25px;
+}
+
+/* Videonun responsive görünmesi için genişlik ayarı yaptım */
+.t-video-alan iframe{
+    width: 80%;
+    height: 400px;
+    border-radius: 12px;
+}
+
+/* Genel kapanış alanı */
+.t-kapanis{
+    background-color: #3f4f3c;
+    color: white;
+    text-align: center;
+    padding: 60px 20px 30px;
+}
+
+.t-kapanis h2{
+    margin-bottom: 15px;
+}
+
+.t-kapanis p{
+    margin-bottom: 20px;
+}
+
+.t-kapanis-alt{
+    border-top: 1px solid rgba(255,255,255,0.3);
+    padding-top: 15px;
+    font-size: 14px;
+}
+
+/* HAKKIMIZDA KISMI */
+
+.t-hakkimizda-alan{
+    display: flex;
+
+    /* Hocam burada içerikleri yan yana getirmek için flex kullandım */
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 40px;
+
+    padding: 60px;
+}
+
+/* Yazı alanı */
+.t-hakkimizda-metin{
+    width: 50%;
+}
+
+.t-hakkimizda-metin h2{
+    color: #228B22;
+    margin-bottom: 20px;
+}
+
+.t-hakkimizda-metin p{
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+/* Görsel alanı */
+.t-hakkimizda-foto{
+    width: 40%;
+}
+
+.t-hakkimizda-foto img{
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* Alt içerik alanı */
+.t-hakkimizda-alt{
+    padding: 50px;
+}
+
+/* Hocam burada ikinci bölümü yan yana göstermek için tekrar flex kullandım */
+.t-hakkimizda-icerik{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.t-hakkimizda-icerik img{
+    width: 40%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.t-hakkimizda-yazi{
+    width: 55%;
+}
+
+.t-hakkimizda-yazi p{
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+/* İLETİŞİM KISMI */
+.t-iletisim-alan{
+    display: flex;
+    justify-content: center;
+    padding: 60px;
+}
+
+/* Form kutusu */
+.t-form-kutu{
+    width: 500px;
+    background-color: white;
+    padding: 35px;
+    border-radius: 12px;
+
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+/* Başlık */
+.t-form-baslik{
+    text-align: center;
+    color: #228B22;
+    margin-bottom: 30px;
+}
+
+/* Form satırları */
+.t-form-satir{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.t-form-satir label{
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.t-form-satir input,
+.t-form-satir select,
+.t-form-satir textarea{
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+/* Mesaj alanı */
+.t-form-satir textarea{
+    height: 120px;
+    resize: none;
+}
+
+/* Radio alanı */
+.t-radio-alan{
+    margin-bottom: 25px;
+}
+
+/* Buton alanı */
+.t-buton-alan{
+    text-align: center;
+}
+
+.t-buton-alan button{
+    background-color: #228B22;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Hover efekti */
+.t-buton-alan button:hover{
+    background-color: #1c721c;
+}
+
+/* Bilgi alanı */
+.t-bilgi-alan{
+    text-align: center;
+    padding-bottom: 30px;
+}
+
+.t-bilgi-alan p{
+    margin: 10px 0;
+    color: #228B22;
+}
+
+/* İkonlar */
+.t-bilgi-alan i{
+    margin-right: 8px;
+}
+
+/* Harita alanı */
+.t-harita-alan{
+    padding: 40px;
+    background-color: #e8f5e9;
+}
+
+/* GİRİŞ ALANI */
+.t-giris-alan{
+    display: flex;
+    justify-content: center;
+    padding: 70px;
+}
+
+/* Giriş kutusu */
+.t-giris-kutu{
+    width: 450px;
+    background-color: white;
+    padding: 40px;
+
+    border-radius: 12px;
+
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+/* Başlık */
+.t-giris-kutu h2{
+    text-align: center;
+    color: #228B22;
+    margin-bottom: 30px;
+}
+
+/* Satırlar */
+.t-giris-satir{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.t-giris-satir label{
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.t-giris-satir input{
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+/* Buton */
+.t-giris-buton{
+    text-align: center;
+    margin-top: 25px;
+}
+
+.t-giris-buton button{
+    background-color: #228B22;
+    color: white;
+
+    border: none;
+
+    padding: 12px 35px;
+
+    border-radius: 6px;
+
+    cursor: pointer;
+}
+
+/* Hover efekti */
+.t-giris-buton button:hover{
+    background-color: #1d741d;
+}
+
+/* KAYIT ALANI */
+.t-kayit-alan{
+    display: flex;
+    justify-content: center;
+    padding: 70px;
+}
+
+/* Kayıt kutusu */
+.t-kayit-kutu{
+    width: 500px;
+    background-color: white;
+    padding: 40px;
+
+    border-radius: 12px;
+
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+/* Başlık */
+.t-kayit-kutu h2{
+    text-align: center;
+    color: #228B22;
+    margin-bottom: 30px;
+}
+
+/* Satırlar */
+.t-kayit-satir{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.t-kayit-satir label{
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.t-kayit-satir input,
+.t-kayit-satir select{
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+/* Buton */
+.t-kayit-buton{
+    text-align: center;
+    margin-top: 25px;
+}
+
+.t-kayit-buton button{
+    background-color: #228B22;
+    color: white;
+
+    border: none;
+
+    padding: 12px 35px;
+
+    border-radius: 6px;
+
+    cursor: pointer;
+}
+
+/* Hover efekti */
+.t-kayit-buton button:hover{
+    background-color: #1c721c;
+}
+
+/* ADMİN ALANI */
+.t-admin-alan{
+    display: flex;
+    justify-content: center;
+    padding: 60px;
+}
+
+/* Form kutusu */
+.t-admin-form{
+    width: 550px;
+    background-color: white;
+    padding: 40px;
+
+    border-radius: 12px;
+
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+.t-admin-form h2{
+    text-align: center;
+    color: #228B22;
+    margin-bottom: 30px;
+}
+
+/* Satırlar */
+.t-admin-satir{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.t-admin-satir label{
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.t-admin-satir input,
+.t-admin-satir select{
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+/* Buton alanı */
+.t-admin-buton{
+    text-align: center;
+    margin-top: 25px;
+}
+
+.t-admin-buton button{
+    background-color: #228B22;
+    color: white;
+
+    border: none;
+
+    padding: 12px 35px;
+
+    border-radius: 6px;
+
+    cursor: pointer;
+}
+
+/* Hover efekti */
+.t-admin-buton button:hover{
+    background-color: #1c721c;
+}
+
+/* Tablo alanı */
+.t-admin-tablo-alan{
+    padding: 50px;
+}
+
+.t-admin-tablo-alan h2{
+    text-align: center;
+    color: #228B22;
+    margin-bottom: 25px;
+}
+
+/* Admin tablosu */
+.t-admin-tablo{
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+
+    background-color: white;
+
+    box-shadow: 0 0 15px rgba(0,0,0,0.08);
+}
+
+.t-admin-tablo th{
+    background-color: #228B22;
+    color: white;
+    padding: 15px;
+}
+
+.t-admin-tablo td{
+    padding: 14px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* nth-child kullanımı */
+.t-admin-tablo tr:nth-child(even){
+    background-color: #edf7ed;
+}
+
+/* Silme butonu */
+.t-sil-buton{
+    background-color: #b22222;
+    color: white;
+
+    border: none;
+
+    padding: 8px 16px;
+
+    border-radius: 5px;
+
+    cursor: pointer;
+}
+
+.t-sil-buton:hover{
+    background-color: #8f1a1a;
+}
+
+/* Çıkış alanı */
+.t-cikis-alan{
+
+    text-align: right;
+
+    padding: 20px 50px;
+
+}
+
+/* Çıkış butonu */
+.t-cikis-buton{
+
+    background-color: #b22222;
+
+    color: white;
+
+    padding: 10px 20px;
+
+    text-decoration: none;
+
+    border-radius: 6px;
+
+}
+
+/* Hover */
+.t-cikis-buton:hover{
+
+    background-color: #8f1a1a;
+
+}
+
+/* Rezervasyon liste alanı */
+.t-rezervasyon-liste{
+
+    padding: 50px;
+
+}
+
+/* Başlık */
+.t-rezervasyon-liste h2{
+
+    color: #228B22;
+
+    margin-bottom: 20px;
+
+    text-align: center;
+
+}
+
+/* Tablo */
+.t-rezervasyon-tablo{
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+    background-color: white;
+
+    border-radius: 10px;
+
+    overflow: hidden;
+
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+
+}
+
+/* Başlık */
+.t-rezervasyon-tablo th{
+
+    background-color: #228B22;
+
+    color: white;
+
+    padding: 15px;
+
+}
+
+/* Hücreler */
+.t-rezervasyon-tablo td{
+
+    padding: 14px;
+
+    border-bottom: 1px solid #ddd;
+
+    text-align: center;
+
+}
+
+/* Hover efekti */
+.t-rezervasyon-tablo tr:hover{
+
+    background-color: #f1f8f4;
+
+}
+
+/* Sil butonu */
+.t-sil-buton{
+
+    background-color: #b22222;
+
+    color: white;
+
+    padding: 8px 15px;
+
+    text-decoration: none;
+
+    border-radius: 5px;
+
+}
+
+/* Hover */
+.t-sil-buton:hover{
+
+    background-color: #8f1a1a;
+
+}
+
+/* İstatistik alanı */
+.t-istatistik-alan{
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 30px;
+
+    padding: 50px;
+
+    flex-wrap: wrap;
+
+}
+
+/* Kart */
+.t-istatistik-kart{
+
+    width: 250px;
+
+    background: rgba(255,255,255,0.9);
+
+    backdrop-filter: blur(8px);
+
+    border-radius: 20px;
+
+    padding: 30px;
+
+    text-align: center;
+
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+
+    transition: 0.4s;
+
+    border: 1px solid rgba(255,255,255,0.4);
+
+}
+
+/* Hover */
+.t-istatistik-kart:hover{
+
+    transform: translateY(-10px);
+
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+
+}
+
+/* Emoji alanı */
+.t-istatistik-icon{
+
+    font-size: 40px;
+
+    margin-bottom: 15px;
+
+}
+
+/* Başlık */
+.t-istatistik-kart h3{
+
+    color: #228B22;
+
+    margin-bottom: 10px;
+
+    font-size: 20px;
+
+}
+
+/* Sayılar */
+.t-istatistik-kart p{
+
+    font-size: 35px;
+
+    font-weight: bold;
+
+    color: #333;
+
+}
+
+/* Hoşgeldin alanı */
+.t-hosgeldin-alan{
+
+    text-align: center;
+
+    padding: 40px 20px 10px;
+
+}
+
+/* Başlık */
+.t-hosgeldin-alan h2{
+
+    color: #228B22;
+
+    font-size: 34px;
+
+    margin-bottom: 10px;
+
+}
+
+/* Yazı */
+.t-hosgeldin-alan p{
+
+    color: #555;
+
+    font-size: 16px;
+
+}
+
+/* Başarılı mesaj */
+.t-basarili-mesaj{
+
+    width: 400px;
+
+    margin: 20px auto;
+
+    background-color: #d4edda;
+
+    color: #155724;
+
+    padding: 15px;
+
+    border-radius: 10px;
+
+    text-align: center;
+
+    font-weight: bold;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+
+}
+
+/* Düzenle butonu */
+.t-duzenle-buton{
+
+    background-color: #228B22;
+
+    color: white;
+
+    padding: 8px 15px;
+
+    border-radius: 5px;
+
+    text-decoration: none;
+
+}
+
+/* Hover */
+.t-duzenle-buton:hover{
+
+    background-color: #1b6e1b;
+
+}
+
+/* Radio alanı */
+.t-radio-alan{
+
+    display: flex;
+
+    gap: 15px;
+
+    align-items: center;
+
+}
+
+/* Yazılar */
+.t-radio-alan span{
+
+    margin-right: 10px;
+
+    color: #333;
+
+}
+
+

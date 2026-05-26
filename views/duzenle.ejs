@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Rezervasyon Düzenle</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+
+<section class="t-admin-alan">
+    <div class="t-admin-form">
+        <h2>Rezervasyon Düzenle</h2>
+
+        <form action="/api/251109095/guncelle/<%= rezervasyon.id %>" method="POST">
+
+            <div class="t-admin-satir">
+                <label>Müşteri Adı</label>
+                <input type="text" name="musteri_adi" value="<%= rezervasyon.musteri_adi %>" required>
+            </div>
+
+            <div class="t-admin-satir">
+                <label>Kamp Alanı</label>
+                <input type="text" name="kamp_alani" value="<%= rezervasyon.kamp_alani %>">
+            </div>
+
+            <div class="t-admin-satir">
+                <label>Tarih</label>
+                <input type="date" name="tarih" value="<%= new Date(rezervasyon.tarih).toISOString().split('T')[0] %>">
+            </div>
+
+            <div class="t-admin-satir">
+                <label>Paket</label>
+                <input type="text" name="paket" value="<%= rezervasyon.paket %>">
+            </div>
+
+            <div class="t-admin-buton">
+                <button type="submit">Güncelle</button>
+                <a href="/admin" style="display: block; text-align: center; margin-top: 10px; color: #666;">İptal Et</a>
+            </div>
+
+        </form>
+    </div>
+</section>
+
+</body>
+</html>

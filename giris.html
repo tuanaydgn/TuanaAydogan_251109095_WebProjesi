@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Giriş Yap</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+
+</head>
+
+<body>
+
+    <!-- Kapak alanı -->
+<div class="t-kapak-alan">
+
+    <img src="/images/kapak.jpg"
+    alt="Kapak"
+    class="t-kapak-resim">
+
+    <div class="t-kapak-icerik">
+
+        <h1 class="t-kapak-yazi">
+            Giriş Yap
+        </h1>
+
+        <p class="t-kapak-alt-yazi">
+            Hesabınıza giriş yapın
+        </p>
+
+    </div>
+
+</div>
+
+<nav class="t-menu">
+
+    <ul class="t-menu-liste">
+
+        <li>
+            <a href="/">Anasayfa</a>
+        </li>
+
+        <li>
+            <a href="/hakkimizda">Hakkımızda</a>
+        </li>
+
+        <li>
+            <a href="/iletisim">İletişim</a>
+        </li>
+
+        <li>
+            <a href="/giris">Giriş Yap</a>
+        </li>
+
+        <li>
+            <a href="/kayitol">Kayıt Ol</a>
+        </li>
+
+    </ul>
+
+</nav>
+
+<!-- Hocam burada kullanıcıların sisteme giriş yapabilmesi için form oluşturdum -->
+<section class="t-giris-alan">
+
+    <div class="t-giris-kutu">
+
+        <h2>
+            Kullanıcı Girişi
+        </h2>
+
+        <form action="/251109095/girisKontrol" method="POST">
+
+            <!-- Email -->
+            <div class="t-giris-satir">
+
+                <label>E-Posta</label>
+
+                <input type="email"
+                name="email"
+                placeholder="E-posta adresinizi girin">
+
+            </div>
+
+            <!-- Şifre -->
+            <div class="t-giris-satir">
+
+                <label>Şifre</label>
+
+                <input type="password"
+                name="sifre"
+                placeholder="Şifrenizi girin">       
+
+            </div>
+
+            <!-- Buton -->
+            <div class="t-giris-buton">
+
+                <button type="submit">
+                    Giriş Yap
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</section>
+
+<footer class="t-kapanis">
+
+    <h2>Doğa’da Bir Mola</h2>
+
+    <p>
+        Güvenli rezervasyon sistemi ile doğayı keşfedin.
+    </p>
+
+    <div class="t-kapanis-alt">
+        © 2026 Tüm Hakları Saklıdır
+    </div>
+
+</footer>
+
+</body>
+</html>

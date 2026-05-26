@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+
+    <title>Doğa'da Bir Mola</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+
+    <!-- Hocam burada ikon kullanımı için FontAwesome ekledim -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+</head>
+
+<body>
+    <!-- Hocam burada büyük kapak görseli kullandım -->
+<div class="t-kapak-alan">
+
+    <img src="/images/kapak.jpg"
+    alt="Doğa Kapak"
+    class="t-kapak-resim">
+
+    <!-- Yazıları görselin üstüne bindirmek için ayrı alan açtım -->
+    <div class="t-kapak-icerik">
+
+        <img src="/images/logo.png"
+        alt="Logo"
+        class="t-kapak-logo">
+
+        <h1 class="t-kapak-yazi">
+            Doğa’da Bir Mola
+        </h1>
+
+        <p class="t-kapak-alt-yazi">
+            Doğa Gezisi ve Kamp Rezervasyon Sistemi
+        </p>
+
+    </div>
+
+</div>
+
+<!-- Hocam burada sayfalar arasında geçiş için menü oluşturdum -->
+<nav class="t-menu">
+
+    <ul class="t-menu-liste">
+
+        <li>
+            <a href="/">Anasayfa</a>
+        </li>
+
+        <li>
+            <a href="/hakkimizda">Hakkımızda</a>
+        </li>
+
+        <li>
+            <a href="/iletisim">İletişim</a>
+        </li>
+
+        <li>
+            <a href="/giris">Giriş Yap</a>
+        </li>
+
+        <li>
+            <a href="/kayitol">Kayıt Ol</a>
+        </li>
+
+    </ul>
+
+</nav>
+
+<!-- Hocam burada rezervasyon yapılabilecek kamp alanlarını kart şeklinde gösterdim -->
+<section class="t-kamp-alan">
+
+    <h2 class="t-kamp-baslik">
+        Popüler Kamp Alanları
+    </h2>
+
+    <div class="t-kamp-kartlar">
+
+        <!-- 1 -->
+        <div class="t-kamp-kart">
+
+            <img src="/images/gol.jpg"
+            alt="Göl Kampı">
+
+            <h3>Göl Kenarı Kampı</h3>
+
+            <p>
+                Göl kenarında kamp yapmanın en büyük avantajı, suyun sakinleştirici etkisi ve temiz havadır. Bu tür yerler ruhu dinlendirirken fiziksel yorgunluğu da azaltır. Doğayla baş başa kalmak ister misiniz?
+            </p>
+
+            <button class="t-rezervasyon-buton">
+                Rezervasyon Yap
+            </button>
+
+        </div>
+
+        <!-- 2 -->
+        <div class="t-kamp-kart">
+
+            <img src="/images/orman.jpg"
+            alt="Orman Kampı">
+
+            <h3>Orman Kampı</h3>
+
+            <p>Ormanda yapacağınız uzun bir yürüyüşün ardından çadırınızı kurup, geceyi açık havada geçirmek ve sabah uyandığınızda mis
+             gibi orman kokusu ile güne merhaba demek kulağa hoş geliyor değil mi?
+            </p>
+
+            <button class="t-rezervasyon-buton">
+                Rezervasyon Yap
+            </button>
+
+        </div>
+
+        <!-- 3 -->
+        <div class="t-kamp-kart">
+
+            <img src="/images/ates.jpg"
+            alt="Ateş Kampı">
+
+            <h3>Ateş Başında Kamp</h3>
+
+            <p>
+                İç huzurunuzu yakaladığınız, temiz hava ve güneş ışıkları ile geçireceğiniz unutulmaz anlar arasına her dakika bir yenisini ekleyeceksiniz. Akşam ateş başında marshmallow keyifiniyle vakit geçirmek ister misiniz?.
+            </p>
+
+            <button class="t-rezervasyon-buton">
+                Rezervasyon Yap
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Hocam burada kamp alanlarını daha düzenli göstermek için fiyat tablosu oluşturdum -->
+<section class="t-fiyat-alan">
+
+    <h2 class="t-fiyat-baslik">
+        Kamp Alanı ve Paket Bilgileri
+    </h2>
+
+    <table class="t-fiyat-tablo">
+
+        <tr>
+            <th>Kamp Alanı</th>
+            <th>Paket Türü</th>
+            <th>Süre</th>
+            <th>Fiyat</th>
+        </tr>
+
+        <tr>
+            <td>Sapanca Göl Kampı</td>
+            <td>Standart Çadır</td>
+            <td>1 Gece</td>
+            <td>800 TL</td>
+        </tr>
+
+        <tr>
+            <td>Derin Irmak Bungalov</td>
+            <td>Bungalov Konaklama</td>
+            <td>1 Gece</td>
+            <td>600 TL</td>
+        </tr>
+
+        <tr>
+            <td>Onyx Camping Sapanca</td>
+            <td>Karavan Alanı</td>
+            <td>1 Gece</td>
+            <td>1000 TL</td>
+        </tr>
+
+        <tr>
+            <td>Sapanca Turu</td>
+            <td>VIP Doğa Turu</td>
+            <td>3 Gün</td>
+            <td>2500 TL</td>
+        </tr>
+
+        <tr>
+            <td>GölBaşı Aile Piknik ve Kamp Alanı </td>
+            <td>Aile Kamp Paketi</td>
+            <td>1 Gece</td>
+            <td>1000 TL</td>
+        </tr>
+
+    </table>
+
+</section>
+
+<!-- Hocam burada konuya uygun video ekledim -->
+<section class="t-video-alan">
+
+    <h2>Doğada bir gün</h2>
+
+    <iframe
+    src="https://www.youtube.com/embed/sr8TAc-1vfE"
+    title="Doğa Videosu"
+    allowfullscreen>
+    </iframe>
+
+</section>
+
+<!-- Genel kapanış alanı -->
+<footer class="t-kapanis">
+
+    <h2>Doğa’da Bir Mola</h2>
+
+    <p>
+        Şehir hayatından uzaklaşıp doğayla yeniden buluşun.
+    </p>
+
+    <div class="t-kapanis-alt">
+        © 2026 Tüm Hakları Saklıdır
+    </div>
+
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Kayıt Ol</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+
+</head>
+
+<body>
+
+    <!-- Kapak alanı -->
+<div class="t-kapak-alan">
+
+    <img src="/images/kapak.jpg"
+    alt="Kapak"
+    class="t-kapak-resim">
+
+    <div class="t-kapak-icerik">
+
+        <h1 class="t-kapak-yazi">
+            Kayıt Ol
+        </h1>
+
+        <p class="t-kapak-alt-yazi">
+            Hemen ücretsiz hesap oluşturun
+        </p>
+
+    </div>
+
+</div>
+
+<nav class="t-menu">
+
+    <ul class="t-menu-liste">
+
+        <li>
+            <a href="/">Anasayfa</a>
+        </li>
+
+        <li>
+            <a href="/hakkimizda">Hakkımızda</a>
+        </li>
+
+        <li>
+            <a href="/iletisim">İletişim</a>
+        </li>
+
+        <li>
+            <a href="/giris">Giriş Yap</a>
+        </li>
+
+        <li>
+            <a href="/kayitol">Kayıt Ol</a>
+        </li>
+
+    </ul>
+
+</nav>
+
+<!-- Hocam burada kullanıcıların sisteme kayıt olabilmesi için form oluşturdum -->
+<section class="t-kayit-alan">
+
+    <div class="t-kayit-kutu">
+
+        <h2>
+            Yeni Hesap Oluştur
+        </h2>
+
+        <form action="/251109095/kayitol" method="POST">
+
+            <!-- Ad -->
+            <div class="t-kayit-satir">
+
+                <label>Ad Soyad</label>
+
+                <input type="text"
+                name="adsoyad"
+                placeholder="Adınızı girin">
+
+            </div>
+
+            <!-- Email -->
+            <div class="t-kayit-satir">
+
+                <label>E-Posta</label>
+
+                <input type="email"
+                name="email"
+                placeholder="E-posta adresinizi girin">
+
+            </div>
+
+            <!-- Telefon -->
+            <div class="t-kayit-satir">
+
+                <label>Telefon</label>
+
+                <input type="tel"
+                name="telefon"
+                placeholder="05xx xxx xx xx">
+                
+
+            </div>
+
+            <!-- Şifre -->
+            <div class="t-kayit-satir">
+
+                <label>Şifre</label>
+
+                <input type="password"
+                name="sifre"
+                placeholder="Şifrenizi oluşturun">
+
+            </div>
+
+            <!-- Kamp tercihi -->
+            <div class="t-kayit-satir">
+
+                <label>Tercih Edilen Kamp Türü</label>
+
+                <select name="kamp_turu">
+
+                    <option>Çadır Kampı</option>
+
+                    <option>Bungalov</option>
+
+                    <option>Karavan Alanı</option>
+
+                    <option>Doğa Yürüyüşü</option>
+
+                </select>
+
+            </div>
+
+            <!-- Buton -->
+            <div class="t-kayit-buton">
+
+                <button type="submit">
+                    Kayıt Ol
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</section>
+
+<footer class="t-kapanis">
+
+    <h2>Doğa’da Bir Mola</h2>
+
+    <p>
+        Doğa deneyimi için hemen kayıt olun.
+    </p>
+
+    <div class="t-kapanis-alt">
+        © 2026 Tüm Hakları Saklıdır
+    </div>
+
+</footer>
+
+</body>
+</html>
