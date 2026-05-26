@@ -2,8 +2,6 @@
 
 ## Proje Bilgileri
 
-Bu proje, CPP102 Web Programlama dersi için hazırlanmış bir fullstack web uygulamasıdır.
-
 - Proje konusu: Doğa Gezisi Rezervasyon Sistemi
 - Öğrenci numarası: 251109095
 - Konu grubu: 4 veya 5
@@ -218,23 +216,3 @@ DELETE /api/251109095/sil/:id
 - 3 tablo kullanımı
 - JOIN ile tablo ilişkisi
 - REST API ile GET, POST, PUT ve DELETE işlemleri
-
-## Teslim İçin Hazırlanacaklar
-
-Teslim formuna aşağıdaki iki bağlantı eklenmelidir:
-
-- GitHub public depo bağlantısı
-- YouTube proje tanıtım videosu bağlantısı
-
-Video kaydında gösterilmesi gerekenler:
-
-- Anasayfa, içerik sayfaları ve admin paneli
-- Kullanıcı kayıt işlemi
-- Kullanıcı giriş işlemi
-- Rezervasyon ekleme
-- Rezervasyon silme
-- Veritabanında verilerin göründüğü ekran
-
-## Not
-
-Bu projede CSS class isimleri öğrenci adının baş harfi olan `t` ile başlatılmış ve Türkçe tanımlar kullanılmıştır. API endpointlerinde ve veritabanı tablo adlarında öğrenci numarası olan `251109095` ön eki kullanılmıştır.
